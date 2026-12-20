@@ -1,6 +1,6 @@
 /* 비봉요양원 면회예약 보호자용 PWA — 서비스 워커
    © 2026 김종문 (Restree). All rights reserved. */
-const CACHE_NAME = 'bb-res-pwa-v2';
+const CACHE_NAME = 'bb-res-pwa-v3';
 const ASSETS = [
   '/bb-reservation/',
   '/bb-reservation/index.html',
